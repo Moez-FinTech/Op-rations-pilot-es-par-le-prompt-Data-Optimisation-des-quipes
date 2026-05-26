@@ -163,4 +163,4 @@ opérant à l'intersection de l'infrastructure IT, de l'ERP (SAP FICO) et du pil
 
 ---
 
-*Contact : [linkedin.com/in/moez-lagha](https://linkedin.com/in/moez-lagha)*
+*Contact : www.linkedin.com/in/moez-l-agha-b020032b5*
