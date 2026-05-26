@@ -1,0 +1,2 @@
+# Op-rations-pilot-es-par-le-prompt-Data-Optimisation-des-quipes
+Context : Support team of 8 technicians, ~20 daily L1/L2 tickets, 3 hours/day of unplanned on-site interventions. Observation : zero incidents on Thursdays and Fridays. Prompt engineering approach : Structured the operational variables (ticket volume, intervention load, peak/off-peak days, headcount) into an AI query to model optimal team s
